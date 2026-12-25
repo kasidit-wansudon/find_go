@@ -11,7 +11,7 @@ didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: An
 GeneratedPluginRegistrant.register(with: self)
     SwiftFlutterBackgroundServicePlugin.taskIdentifier = "your.custom.task.identifier"
 //TODO chang Goolge Key for IOS
-GMSServices.provideAPIKey("AIzaSyCsa1Iq5Lg46Dlx4Glvdkhk01hnlxwUWJI")
+GMSServices.provideAPIKey("YOUR_GOOGLE_MAPS_API_KEY")
 return super.application(application, didFinishLaunchingWithOptions: launchOptions)
 }
 }

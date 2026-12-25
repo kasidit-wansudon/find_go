@@ -6,3 +6,12 @@
 key.properties
 **/*.keystore
 **/*.jks
+
+# Google OAuth client files
+client_secret_*.json
+
+# Build output
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.DS_Store
